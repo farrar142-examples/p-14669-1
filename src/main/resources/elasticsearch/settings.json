@@ -1,0 +1,22 @@
+{
+  "analysis": {
+    "filter": {
+      "product_synonym_filter": {
+        "type": "synonym_graph",
+        "synonyms_set": "product_synonyms",
+        "updateable": true
+      }
+    },
+    "analyzer": {
+      "product_synonym_analyzer": {
+        "type": "custom",
+        "tokenizer": "standard",
+        "filter": [
+          "lowercase",
+          "product_synonym_filter"
+        ]
+      }
+    }
+  }
+}
+
